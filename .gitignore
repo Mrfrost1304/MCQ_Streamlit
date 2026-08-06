@@ -1,0 +1,31 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Build and package outputs
+build/
+dist/
+*.egg-info/
+
+# Streamlit local secrets
+.streamlit/secrets.toml
+
+# Environment files and editor settings
+.env
+.env.*
+.vscode/
+.idea/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
